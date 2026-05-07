@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CivicTrack AI | Admin</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html" aria-label="CivicTrack AI home">
+          <span class="brand-mark">CT</span>
+          <span><strong>CivicTrack AI</strong><small>Public issue tracking</small></span>
+        </a>
+        <nav class="main-nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="login.html">Login</a>
+          <a href="report.html">Report</a>
+          <a href="tracker.html">Track</a>
+          <a href="admin.html">Admin</a>
+          <a href="analytics.html">Analytics</a>
+        </nav>
+        <button class="ghost-button" id="resetDemo" type="button">Reset demo</button>
+      </header>
+
+      <main class="page-main">
+        <section class="admin-layout">
+          <div class="section-title">
+            <p class="eyebrow">Admin module</p>
+            <h1>Complaint command center</h1>
+          </div>
+          <div class="metric-grid">
+            <article class="metric">
+              <span>Total</span>
+              <strong id="totalMetric">0</strong>
+            </article>
+            <article class="metric">
+              <span>Pending</span>
+              <strong id="pendingMetric">0</strong>
+            </article>
+            <article class="metric">
+              <span>Resolved</span>
+              <strong id="resolvedMetric">0</strong>
+            </article>
+            <article class="metric">
+              <span>Avg. time</span>
+              <strong id="timeMetric">0h</strong>
+            </article>
+          </div>
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Issue</th>
+                  <th>Area</th>
+                  <th>Priority</th>
+                  <th>Status</th>
+                  <th>Officer</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="adminRows"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CivicTrack AI | Home</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html" aria-label="CivicTrack AI home">
+          <span class="brand-mark">CT</span>
+          <span>
+            <strong>CivicTrack AI</strong>
+            <small>Public issue tracking</small>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="login.html">Login</a>
+          <a href="report.html">Report</a>
+          <a href="tracker.html">Track</a>
+          <a href="admin.html">Admin</a>
+          <a href="analytics.html">Analytics</a>
+        </nav>
+        <button class="ghost-button" id="resetDemo" type="button">Reset demo</button>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Smart civic operations</p>
+            <h1>CivicTrack AI</h1>
+            <p>
+              Report potholes, garbage overflow, broken lights, drainage issues, and water leaks in minutes.
+              Citizens get transparent tracking while admins get a live workflow dashboard.
+            </p>
+            <div class="hero-actions">
+              <a class="primary-button" href="login.html">Login / Register</a>
+              <a class="secondary-button" href="report.html">Raise complaint</a>
+              <a class="secondary-button" href="admin.html">Open admin desk</a>
+            </div>
+          </div>
+          <div class="hero-panel" aria-label="Live civic issue snapshot">
+            <div class="signal-map">
+              <span class="pin pin-road"></span>
+              <span class="pin pin-garbage"></span>
+              <span class="pin pin-water"></span>
+              <span class="pin pin-light"></span>
+              <span class="map-road road-one"></span>
+              <span class="map-road road-two"></span>
+            </div>
+            <div class="hero-stats">
+              <span><strong id="heroOpen">0</strong> open</span>
+              <span><strong id="heroResolved">0</strong> resolved</span>
+              <span><strong id="heroPriority">0</strong> high priority</span>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

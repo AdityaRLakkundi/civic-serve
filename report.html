@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CivicTrack AI | Report Complaint</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html" aria-label="CivicTrack AI home">
+          <span class="brand-mark">CT</span>
+          <span><strong>CivicTrack AI</strong><small>Public issue tracking</small></span>
+        </a>
+        <nav class="main-nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="login.html">Login</a>
+          <a href="report.html">Report</a>
+          <a href="tracker.html">Track</a>
+          <a href="admin.html">Admin</a>
+          <a href="analytics.html">Analytics</a>
+        </nav>
+        <button class="ghost-button" id="resetDemo" type="button">Reset demo</button>
+      </header>
+
+      <main class="page-main">
+        <section class="section-grid">
+          <aside class="panel compact-panel">
+            <div class="section-title">
+              <p class="eyebrow">Signed in as</p>
+              <h2>Citizen profile</h2>
+            </div>
+            <div class="signed-in" id="signedInBox" hidden></div>
+            <p class="microcopy">Not logged in? You can still submit as Demo Citizen, or use the login page first.</p>
+            <a class="secondary-button full-width" href="login.html">Go to login</a>
+          </aside>
+
+          <div class="panel">
+            <div class="section-title split-title">
+              <span>
+                <p class="eyebrow">Raise complaint</p>
+                <h1>Tell the city what needs fixing</h1>
+              </span>
+              <span class="status-pill" id="aiBadge">AI ready</span>
+            </div>
+            <form id="complaintForm" class="complaint-form">
+              <div class="form-row">
+                <label>
+                  Category
+                  <select id="categoryInput" required>
+                    <option value="">Auto detect or choose</option>
+                    <option>Garbage</option>
+                    <option>Water Leakage</option>
+                    <option>Road Damage</option>
+                    <option>Street Light Issue</option>
+                    <option>Drainage Problem</option>
+                    <option>Traffic Issue</option>
+                    <option>Others</option>
+                  </select>
+                </label>
+                <label>
+                  Location
+                  <div class="input-with-action">
+                    <input id="locationInput" type="text" placeholder="MG Road, Ward 12" required />
+                    <button id="gpsButton" type="button" title="Use current GPS location">GPS</button>
+                  </div>
+                </label>
+              </div>
+
+              <label>
+                Description
+                <textarea id="descriptionInput" rows="5" placeholder="Describe the issue, landmark, and urgency." required></textarea>
+              </label>
+
+              <div class="upload-grid">
+                <label class="upload-box">
+                  <input id="mediaInput" type="file" accept="image/*,video/*" />
+                  <span>Upload photo or video</span>
+                  <small>AI categorization uses file name and description in this demo.</small>
+                </label>
+                <div class="preview-box" id="previewBox">
+                  <span>No media selected</span>
+                </div>
+              </div>
+
+              <div class="smart-summary" id="smartSummary">
+                <span>Duplicate scan and priority detection will run before submission.</span>
+              </div>
+
+              <button class="primary-button full-width" type="submit">Submit complaint</button>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,53 @@
+{
+  "currentUser": {
+    "id": "arlakkundi2-gmail-com",
+    "name": "aditya",
+    "contact": "arlakkundi2@gmail.com"
+  },
+  "complaints": [
+    {
+      "id": "CT-2401",
+      "userId": "demo-user",
+      "reporter": "Rohan Mehta",
+      "category": "Road Damage",
+      "description": "Large pothole near the bus stop after last night's rain.",
+      "location": "MG Road, Ward 12",
+      "status": "Assigned",
+      "priority": "High",
+      "officer": "A. Sharma",
+      "createdAt": 1778112750095,
+      "media": ""
+    },
+    {
+      "id": "CT-2402",
+      "userId": "guest",
+      "reporter": "Farah Khan",
+      "category": "Garbage",
+      "description": "Garbage overflow near market entrance causing bad smell.",
+      "location": "Central Market, Ward 8",
+      "status": "In Progress",
+      "priority": "Medium",
+      "officer": "P. Verma",
+      "createdAt": 1778073150096,
+      "media": ""
+    },
+    {
+      "id": "CT-2403",
+      "userId": "guest",
+      "reporter": "Dev Nair",
+      "category": "Street Light Issue",
+      "description": "Street light not working for three days on the service lane.",
+      "location": "Lake View Colony, Ward 4",
+      "status": "Resolved",
+      "priority": "Low",
+      "officer": "N. Iyer",
+      "createdAt": 1777986750096,
+      "media": ""
+    }
+  ],
+  "notifications": [
+    "Complaint CT-2402 moved to In Progress by Sanitation.",
+    "Officer A. Sharma assigned to CT-2401.",
+    "Street light issue CT-2403 marked Resolved."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "civictrack-ai",
+  "version": "1.0.0",
+  "description": "Smart public complaint and issue tracking system demo.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "civic",
+    "complaint",
+    "hackathon"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CivicTrack AI | Login</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html" aria-label="CivicTrack AI home">
+          <span class="brand-mark">CT</span>
+          <span><strong>CivicTrack AI</strong><small>Public issue tracking</small></span>
+        </a>
+        <nav class="main-nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="login.html">Login</a>
+          <a href="report.html">Report</a>
+          <a href="tracker.html">Track</a>
+          <a href="admin.html">Admin</a>
+          <a href="analytics.html">Analytics</a>
+        </nav>
+        <button class="ghost-button" id="resetDemo" type="button">Reset demo</button>
+      </header>
+
+      <main class="page-main narrow-page">
+        <section class="panel">
+          <div class="section-title">
+            <p class="eyebrow">Citizen access</p>
+            <h1>Login / Register</h1>
+          </div>
+          <form id="loginForm" class="stacked-form" action="report.html" method="get">
+            <label>
+              Full name
+              <input id="nameInput" type="text" placeholder="Ananya Rao" required />
+            </label>
+            <label>
+              Email or mobile
+              <input id="contactInput" type="text" placeholder="ananya@example.com" required />
+            </label>
+            <label>
+              One-time passcode
+              <input id="otpInput" type="text" inputmode="numeric" placeholder="123456" maxlength="6" required />
+            </label>
+            <button class="primary-button full-width" type="submit">Continue to report</button>
+          </form>
+          <p class="microcopy" id="loginMessage" aria-live="polite"></p>
+          <p class="microcopy">Demo OTP accepts any 6 digits.</p>
+          <div class="signed-in" id="signedInBox" hidden></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CivicTrack AI | Complaint Tracker</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html" aria-label="CivicTrack AI home">
+          <span class="brand-mark">CT</span>
+          <span><strong>CivicTrack AI</strong><small>Public issue tracking</small></span>
+        </a>
+        <nav class="main-nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="login.html">Login</a>
+          <a href="report.html">Report</a>
+          <a href="tracker.html">Track</a>
+          <a href="admin.html">Admin</a>
+          <a href="analytics.html">Analytics</a>
+        </nav>
+        <button class="ghost-button" id="resetDemo" type="button">Reset demo</button>
+      </header>
+
+      <main class="page-main">
+        <section class="section-grid">
+          <div class="panel">
+            <div class="section-title split-title">
+              <span>
+                <p class="eyebrow">Complaint tracker</p>
+                <h1>Live status updates</h1>
+              </span>
+              <select id="trackerFilter" aria-label="Filter tracker complaints">
+                <option value="all">All complaints</option>
+                <option value="mine">My complaints</option>
+                <option value="open">Open complaints</option>
+                <option value="Resolved">Resolved</option>
+              </select>
+            </div>
+            <div class="complaint-list" id="trackerList"></div>
+          </div>
+          <aside class="panel compact-panel">
+            <div class="section-title">
+              <p class="eyebrow">Status flow</p>
+              <h2>Resolution pipeline</h2>
+            </div>
+            <ol class="status-flow">
+              <li>Submitted</li>
+              <li>Under Review</li>
+              <li>Assigned</li>
+              <li>In Progress</li>
+              <li>Resolved</li>
+            </ol>
+          </aside>
+        </section>
+      </main>
+    </div>
+
+    <template id="complaintCardTemplate">
+      <article class="complaint-card">
+        <div class="card-media"></div>
+        <div class="card-body">
+          <div class="card-heading">
+            <span class="status-pill"></span>
+            <strong></strong>
+          </div>
+          <p></p>
+          <div class="meta-line"></div>
+          <div class="progress-track"></div>
+        </div>
+      </article>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
